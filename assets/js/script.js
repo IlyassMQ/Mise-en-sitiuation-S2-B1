@@ -28,6 +28,12 @@ function filterItemsBySize(maxSize) {
   // Piste pour la boucle : items.forEach(item => { ... });
   
   // Ne pas oublier de mettre à jour le compteur d'éléments visibles
+  items.forEach(item=>{
+  if (item.lenght<=maxSize){
+      item.style.display=='block'
+  }
+  })
+
   updateCount();
 }
 
@@ -36,7 +42,7 @@ function filterItemsBySize(maxSize) {
  */
 function sortItemsAlphabetically() {
   const items = Array.from(itemList.children);
-
+    items.sort()
   // TODO: Filtrer les éléments visibles, les trier par ordre alphabétique
   // avec localeCompare, puis les réinsérer dans itemList dans l'ordre.
   
